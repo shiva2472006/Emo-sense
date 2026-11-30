@@ -1,0 +1,6 @@
+{
+  "name": "EmoSense - Multimodal Emotion Detection",
+  "description": "Multimodal emotion detection system analyzing speech acoustics and text semantics with late-fusion neural classification and model evaluation dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
